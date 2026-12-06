@@ -1,7 +1,7 @@
 services:
   # PostgreSQL database for storing weather data
   postgres:
-    image: postgres:18
+    image: postgres:19
     restart: always
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
